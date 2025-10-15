@@ -1,0 +1,6 @@
+@Task6_ComputerPeripherals_WebAPI_HostAddress = http://localhost:5210
+
+GET {{Task6_ComputerPeripherals_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
